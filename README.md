@@ -11,14 +11,16 @@ Start with the maintained, tested Python reference below. It builds an explicit 
 ```sh
 git clone --recurse-submodules https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS.git
 cd Open_Starting_Kpipeline_TACITUS/maintained-pipeline/reference-pipeline
-PYTHONPATH=src python -m unittest discover -s tests -v
-PYTHONPATH=src python -m tacitus_pipeline build \
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+PYTHONPATH=src python3 -m tacitus_pipeline build \
   --input examples/team-handoff/collection.json \
   --ontology ontology/team-knowledge.json \
   --layer layers/team-handoff.json \
   --question "What context should travel with a team handoff?" \
   --app-export --output build/team-handoff
 ```
+
+If your local clone already exists and `maintained-pipeline/` is empty, run `git submodule update --init --recursive` once before `cd` into `maintained-pipeline/reference-pipeline`.
 
 Python 3.11+ with the standard library. The demonstration discussion is authored fixture data. In the authenticated App Library, choose Import context graph, preview the resulting `app-bundle.json` and save the capsule and artefact. Imported interpretations enter the review flow. Hosted generation is paused.
 

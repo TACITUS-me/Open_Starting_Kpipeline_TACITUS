@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it with the metadata below."
+title: "Open Starting Kpipeline TACITUS"
+type: software
+authors:
+  - given-names: Giulio
+    family-names: Catanzariti
+    affiliation: TACITUS
+repository-code: "https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS"
+license: Apache-2.0
