@@ -3,7 +3,7 @@
 
 # Core LLM & Embeddings
 google-cloud-aiplatform>=1.38.0
-google-generativeai>=0.3.0
+google-generativeai>=0.8.6
 
 # Graph Databases
 neo4j>=5.14.0
