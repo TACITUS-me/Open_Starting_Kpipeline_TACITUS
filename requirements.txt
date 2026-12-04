@@ -10,7 +10,7 @@ neo4j>=5.14.0
 # falkordb>=1.0.0  # Optional: uncomment for FalkorDB support
 
 # Vector Search
-faiss-cpu>=1.7.4
+faiss-cpu>=1.16.0
 
 # Schema & Validation
 pydantic>=2.5.0
