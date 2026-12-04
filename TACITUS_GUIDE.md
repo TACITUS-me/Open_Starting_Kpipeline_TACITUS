@@ -2,7 +2,7 @@
 
 Build an attributed source graph, bounded context capsule and review sheet from a pinned maintained implementation.
 
-**Stage:** 42 standard-library reference tests pass at the recorded pin. Historical notebooks and live model use have separate requirements.
+**Stage:** 57 standard-library reference tests pass at the recorded pin. Historical notebooks and live model use have separate requirements.
 
 ## Play the idea
 
@@ -29,4 +29,4 @@ TACITUS builds data structures → task-specific context → inspectable artifac
 
 ## Reproduce the maintained implementation
 
-Use the root README’s recursive clone and standard-library build commands. The Git submodule pin is immutable until explicitly updated. The 11 November reconciliation checked 42 reference tests at `079f2d3`; the historical notebooks were not included. Read `maintained-pipeline/reference-pipeline/src/tacitus_pipeline/core.py` for validation/assembly and `generation.py`/`agent.py` for optional model and bounded evidence-inspection paths.
+Use the root README’s recursive clone and standard-library build commands. The Git submodule pin is immutable until explicitly updated. This audit checked 57 reference tests at `fc5349b`; the historical notebooks were not included. Read `maintained-pipeline/reference-pipeline/src/tacitus_pipeline/core.py` for validation/assembly and `generation.py`/`agent.py` for optional model and bounded evidence-inspection paths. See [docs/TOUR.md](docs/TOUR.md) for the verified command sequence.

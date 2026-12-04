@@ -53,6 +53,6 @@ The maintained source currently lives under the founder's public account; it has
 
 ## Format boundaries and verification
 
-The pinned compiler includes the generic team ontology, explicit App export, a reproducible source-edition proof and the controlled model-evaluation protocol. Its 48 tests pass locally without a model account. App import uses its own authenticated preview, native versions and human review flow. [Import contract](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/app-import.md)
+The pinned compiler includes the generic team ontology, explicit App export, a reproducible source-edition proof and the controlled model-evaluation protocol. Its 57 tests pass locally without a model account. App import uses its own authenticated preview, native versions and human review flow. [Verified tour](docs/TOUR.md) · [Import contract](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/app-import.md)
 
 Earlier notebooks and other context formats retain their own contracts. Source rights and licenses remain attached. Hosted generation in the TACITUS App is paused.
