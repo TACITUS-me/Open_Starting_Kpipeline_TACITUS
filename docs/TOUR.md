@@ -17,7 +17,7 @@ If `maintained-pipeline/` is empty in an existing clone:
 git submodule update --init --recursive
 ```
 
-The Git submodule pin is immutable until explicitly updated. This audit checked pin `fc5349b`.
+The Git submodule pin is immutable until explicitly updated. Confirm the current pin with `git submodule status` (must include `reference-pipeline/scripts/golden_path_syria.sh`). Advantage and golden-path write-ups: [ADVANTAGE.md](ADVANTAGE.md) · [GOLDEN_PATH.md](GOLDEN_PATH.md).
 
 ## 2) Run the credential-free unit tests
 

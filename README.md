@@ -2,6 +2,8 @@
 
 Portfolio reviewer checklist: [Inspectable advantage matrix](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md)
 
+Key links: [**Advantage**](docs/ADVANTAGE.md) · [**Golden path**](docs/GOLDEN_PATH.md) · [Verified tour](docs/TOUR.md)
+
 Reusable context for teams working with knowledge.
 
 Start with the maintained, tested Python reference below. It builds an explicit source graph, applies a semantic layer, prepares a bounded context capsule and can produce a cited model draft. This organization repository pins the implementation as a Git submodule so the code has one maintained source.
@@ -55,6 +57,6 @@ The maintained source currently lives under the founder's public account; it has
 
 ## Format boundaries and verification
 
-The pinned compiler includes the generic team ontology, explicit App export, a reproducible source-edition proof and the controlled model-evaluation protocol. Its 57 tests pass locally without a model account. App import uses its own authenticated preview, native versions and human review flow. [Verified tour](docs/TOUR.md) · [Import contract](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/app-import.md)
+The pinned compiler includes the generic team ontology, explicit App export, a reproducible source-edition proof and the controlled model-evaluation protocol. Its 57 tests pass locally without a model account. App import uses its own authenticated preview, native versions and human review flow. [Advantage](docs/ADVANTAGE.md) · [Golden path (team-handoff + Syria→Workbench)](docs/GOLDEN_PATH.md) · [Verified tour](docs/TOUR.md) · [Import contract](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/app-import.md)
 
 Earlier notebooks and other context formats retain their own contracts. Source rights and licenses remain attached. Hosted generation in the TACITUS App is paused.
