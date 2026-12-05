@@ -1,5 +1,7 @@
 # TACITUS knowledge-context starting point
 
+Portfolio reviewer checklist: [Inspectable advantage matrix](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md)
+
 Reusable context for teams working with knowledge.
 
 Start with the maintained, tested Python reference below. It builds an explicit source graph, applies a semantic layer, prepares a bounded context capsule and can produce a cited model draft. This organization repository pins the implementation as a Git submodule so the code has one maintained source.
