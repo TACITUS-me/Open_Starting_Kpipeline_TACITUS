@@ -4,6 +4,8 @@ Portfolio reviewer checklist: [Inspectable advantage matrix](https://github.com/
 
 Key links: [**Advantage**](docs/ADVANTAGE.md) · [**Golden path**](docs/GOLDEN_PATH.md) · [Verified tour](docs/TOUR.md)
 
+**Org starter one-liner:** submodule team-handoff build **and** `maintained-pipeline/reference-pipeline/scripts/golden_path_syria.sh` for the Workbench Policy briefing path. Details: [docs/GOLDEN_PATH.md](docs/GOLDEN_PATH.md).
+
 Reusable context for teams working with knowledge.
 
 Start with the maintained, tested Python reference below. It builds an explicit source graph, applies a semantic layer, prepares a bounded context capsule and can produce a cited model draft. This organization repository pins the implementation as a Git submodule so the code has one maintained source.
