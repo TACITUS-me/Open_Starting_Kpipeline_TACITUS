@@ -1,4 +1,4 @@
-# Golden path · OSK pin → inspectable context
+# Reproduce the two policy examples
 
 This repository pins [TACITUS-Knowledge-Pipeline-open](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open)
 as `maintained-pipeline/`. Use the submodule for the offline team-handoff build;
@@ -16,8 +16,9 @@ PYTHONPATH=src python3 -m tacitus_pipeline build \
   --input examples/team-handoff/collection.json \
   --ontology ontology/team-knowledge.json \
   --layer layers/team-handoff.json \
-  --question "What context should travel with a team handoff?" \
+  --question "What context must travel with a recommendation to another teammate?" \
   --app-export --output build/team-handoff
+cmp examples/team-handoff/app-bundle.json build/team-handoff/app-bundle.json
 ```
 
 Inspect `build/team-handoff/app-bundle.json`, `capsule.json` and `receipt.json`.
@@ -25,7 +26,7 @@ Full checked tour: [TOUR.md](TOUR.md).
 
 ## B) Syria → Workbench Policy briefing (upstream KP golden path)
 
-From the pin:
+Start at the root of a fresh recursive clone. If you are already in the reference directory, skip the first command.
 
 ```sh
 cd maintained-pipeline/reference-pipeline

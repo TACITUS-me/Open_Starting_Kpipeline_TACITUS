@@ -1,35 +1,40 @@
-# TACITUS knowledge-context starting point
+# TACITUS policy examples
 
-Portfolio reviewer checklist: [Inspectable advantage matrix](https://github.com/sargonxg/sargonxg/blob/main/docs/INSPECTABLE_ADVANTAGE.md)
+Build a handoff for a colleague or check a draft against the document it cites. Both examples run locally with Python 3.11 or later, Git and Bash. They use the standard library and need no model key.
 
-Key links: [**Advantage**](docs/ADVANTAGE.md) · [**Golden path**](docs/GOLDEN_PATH.md) · [Verified tour](docs/TOUR.md)
+This starter pins [one version of the Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/tree/c9fb90596a8ee7a55f22a60132e913cb8c052113/reference-pipeline). Changes to the compiler belong [upstream](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open). The original notebooks are [historical examples](docs/legacy-notebook.md).
 
-**Org starter one-liner:** submodule team-handoff build **and** `maintained-pipeline/reference-pipeline/scripts/golden_path_syria.sh` for the Workbench Policy briefing path. Details: [docs/GOLDEN_PATH.md](docs/GOLDEN_PATH.md).
+[Organization](https://github.com/TACITUS-me) · [How the examples work](docs/GOLDEN_PATH.md) · [Verification](docs/TOUR.md)
 
-Reusable context for teams working with knowledge.
+## Check a briefing against the evidence
 
-Start with the maintained, tested Python reference below. It builds an explicit source graph, applies a semantic layer, prepares a bounded context capsule and can produce a cited model draft. This organization repository pins the implementation as a Git submodule so the code has one maintained source.
-
-[Website](https://tacitus.me/) · [TACITUS organization](https://github.com/TACITUS-me) · [LinkedIn](https://www.linkedin.com/company/tacitus-me) · [Research index](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/tree/main/research)
-
-## Clone and run
+A recorded draft correctly cites paragraph 4 of Security Council resolution 2254. It mentions the six-month governance target but drops the separate election timetable. Read the third draft item alongside the passage printed below it.
 
 ```sh
 git clone --recurse-submodules https://github.com/TACITUS-me/Open_Starting_Kpipeline_TACITUS.git
 cd Open_Starting_Kpipeline_TACITUS/maintained-pipeline/reference-pipeline
+bash scripts/golden_path_syria.sh
+```
+
+Open `build/syria-agent/step-2/draft.md`. The script compares the result with the saved recording byte for byte. The two model calls in the receipt describe the original run. Replaying it makes no new calls. This exercise concerns the resolution as adopted in 2015.
+
+If you already cloned the starter, run `git submodule update --init --recursive` at the repository root before entering the pipeline directory.
+
+## Prepare a handoff
+
+From the same `maintained-pipeline/reference-pipeline` directory, run the tests and build the fictional team example.
+
+```sh
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 PYTHONPATH=src python3 -m tacitus_pipeline build \
   --input examples/team-handoff/collection.json \
   --ontology ontology/team-knowledge.json \
   --layer layers/team-handoff.json \
-  --question "What context should travel with a team handoff?" \
+  --question "What context must travel with a recommendation to another teammate?" \
   --app-export --output build/team-handoff
 ```
 
-If your local clone already exists and `maintained-pipeline/` is empty, run `git submodule update --init --recursive` once before `cd` into `maintained-pipeline/reference-pipeline`.
-
-Python 3.11+ with the standard library. The demonstration discussion is authored fixture data. In the authenticated App Library, choose Import context graph, preview the resulting `app-bundle.json` and save the capsule and artefact. Imported interpretations enter the review flow. Hosted generation is paused.
-
+Open `build/team-handoff/brief.md` for the selected statements and `receipt.json` in the same folder for the context checksum. The [import contract](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/app-import.md) describes the optional `app-bundle.json` handoff. You can inspect the files without a hosted account.
 
 ## Inspect the work
 
@@ -47,7 +52,7 @@ The Syria example is a historical source exercise, not a current situation asses
 
 The original notebooks, queries and requirements remain in this repository, with their [earlier documentation](docs/legacy-notebook.md). They are historical experiments with separate provider and database requirements, not part of the credential-free reference's test result. Verify their service dependencies before running them.
 
-The maintained source currently lives under the founder's public account; it has not been transferred. Original code licenses and third-party source rights remain attached. TACITUS App hosted generation remains paused; the local reference is a separate working path.
+Original licenses and third-party source rights apply to each example.
 
 ## Learn, inspect and verify
 
@@ -61,4 +66,4 @@ The maintained source currently lives under the founder's public account; it has
 
 The pinned compiler includes the generic team ontology, explicit App export, a reproducible source-edition proof and the controlled model-evaluation protocol. Its 57 tests pass locally without a model account. App import uses its own authenticated preview, native versions and human review flow. [Advantage](docs/ADVANTAGE.md) · [Golden path (team-handoff + Syria→Workbench)](docs/GOLDEN_PATH.md) · [Verified tour](docs/TOUR.md) · [Import contract](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/docs/app-import.md)
 
-Earlier notebooks and other context formats retain their own contracts. Source rights and licenses remain attached. Hosted generation in the TACITUS App is paused.
+The test suite covers the pinned reference implementation. It does not exercise hosted services or the historical notebooks.
