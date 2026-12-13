@@ -20,3 +20,20 @@ jobs:
         run: |
           PYTHONPATH=src python -m unittest discover -s tests -v
           python benchmarks/run.py
+      - name: Reproduce the two documented handoffs
+        working-directory: maintained-pipeline/reference-pipeline
+        run: |
+          bash scripts/golden_path_syria.sh
+          PYTHONPATH=src python3 -m tacitus_pipeline build \
+            --input examples/team-handoff/collection.json \
+            --ontology ontology/team-knowledge.json \
+            --layer layers/team-handoff.json \
+            --question "What context must travel with a recommendation to another teammate?" \
+            --app-export --output build/team-handoff
+          cmp examples/team-handoff/app-bundle.json build/team-handoff/app-bundle.json
+      - name: Confirm the NIST source editions
+        working-directory: maintained-pipeline/reference-pipeline
+        run: |
+          PYTHONPATH=src python3 examples/citation-guidance/compile.py --output build/citation-guidance
+          cmp examples/citation-guidance/proof.json build/citation-guidance/proof.json
+          diff -r examples/citation-guidance/compiled build/citation-guidance/compiled
